@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{article}
+
+% Packages
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{mathtools}
+\usepackage{physics}
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{titling}
+\usepackage{svg}
+
+% Geometry
+\geometry{
+  left=2cm,
+  right=2cm,
+  top=2cm,
+  bottom=2cm
+}
+
+% Title Styling
+\pretitle{
+    \begin{center}
+    \Huge\bfseries
+}
+\posttitle{
+    \end{center}
+}
+
+% Title Information
+\title{Kyrgyzstan}
+\author{John Erinjery}
+\date{}
+
+\begin{document}
+
+\maketitle
+\section{Figures}
+National Flag:
+\begin{figure}[htbp]
+    \centering
+    \includesvg[width=\textwidth]{kyrgystan}
+\end{figure}
+\newpage
+
+Orthographic Projection:
+\begin{figure}[htbp]
+    \centering
+    \includesvg[width=\textwidth]{projection.svg}
+\end{figure}
+\newpage
+
+Map of Kyrgyzstan:
+
+\includegraphics[width=\textwidth]{kyrgystan.png}
+
+\section{Overview}
+Kyrgyzstan (officially the Kyrgyz Republic) is a landlocked country in Central Asia, lying in the Tian Shan and Pamir mountain ranges. Its capital and largest city is Bishkek. Dominated by ethnic Kyrgyz people, with Uzbeks and Russian minorities.\\
+
+The land is very mountainous with the Tian Shan mountains covering over 80\% of the country. (Switzerland of Central Asia). 90\% of the county is over 1500$m$ in elevation.Although isolated by this mountainous terrain, Kyrgyzstan has been a key part of the Silk Road, connecting China to the Middle East and Europe.\\
+
+
+\end{document}
